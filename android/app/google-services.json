@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533832857691",
+    "project_id": "testing-and-quality-assurance",
+    "storage_bucket": "testing-and-quality-assurance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533832857691:android:379240d3b9eb4fc5a2e77e",
+        "android_client_info": {
+          "package_name": "com.example.testing_quality_assurance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0jHqGwohbr_Xgx6mAURXLXS4ISi3gFVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
